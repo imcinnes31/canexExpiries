@@ -233,6 +233,7 @@ const goodFriday = convertToTodaysDate(easterSundayCalc.getTime() - (2 * 8640000
 const easterMonday = convertToTodaysDate(easterSundayCalc.getTime() + (1 * 86400000)).toDateString();
 const christmasDay = convertToTodaysDate(getLocalDate().getFullYear() + "-12-25").toDateString();
 const boxingDay = convertToTodaysDate(getLocalDate().getFullYear() + "-12-26").toDateString();
+const newBoxingDay = convertToTodaysDate(getLocalDate().getFullYear() + "-12-28").toDateString();
 const newYearsDay = convertToTodaysDate((getLocalDate().getFullYear() + 1) + "-01-01").toDateString();
 const truthDay = convertToTodaysDate(getLocalDate().getFullYear() + "-09-30").toDateString();
 const remembranceDay = convertToTodaysDate(getLocalDate().getFullYear() + "-11-11").toDateString();
@@ -264,6 +265,7 @@ export const storeHolidays = {
     [easterMonday]: "Easter Monday",
     [christmasDay]: "Christmas Day",
     [boxingDay]: "Boxing Day",
+    [newBoxingDay]: "December 28",
     [newYearsDay]: "New Years Day",
     [truthDay]: "Truth and Reconciliation Day",
     [tgDayCanada]: "Thanksgiving Monday",
